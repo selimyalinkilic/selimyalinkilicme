@@ -4,7 +4,7 @@ A modern, responsive portfolio website built with SvelteKit and TailwindCSS.
 
 ## 🚀 Live Demo
 
-[View Portfolio](https://www.selimyalinkilic.me/)
+[View Portfolio](https://selimyalinkilic.dev/)
 
 ## ✨ Features
 
@@ -74,7 +74,7 @@ npm run preview
 
 ## 📞 Contact
 
-- **Portfolio**: [selimyalinkilic.me](https://www.selimyalinkilic.me/)
+- **Portfolio**: [selimyalinkilic.dev](https://selimyalinkilic.dev/)
 - **LinkedIn**: [selimyalinkilic](https://www.linkedin.com/in/selimyalinkilic/)
 - **GitHub**: [selimyalinkilic](https://github.com/selimyalinkilic)
 - **Instagram**: [selimyalnklc](https://www.instagram.com/selimyalnklc/)
